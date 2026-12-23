@@ -715,4 +715,21 @@ h1 {
     row-gap: 28px;
     padding-bottom: 76px;
   }
+
+    .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo {
+    gap: 5px;
+  }
+
+  .footer-logo-name {
+    font-size: 22px;
+    white-space: nowrap;
+  }
+
+  .footer-tagline {
+    font-size: 10px;
+  }
 }
