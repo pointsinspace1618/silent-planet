@@ -549,3 +549,170 @@ h1 {
     grid-column: 1 / -1;
   }
 }
+
+@media (max-width: 600px) {
+  :root {
+    --pad: 24px;
+  }
+
+  /* Header */
+  .site-header {
+    height: 56px;
+    margin-top: 0;
+  }
+
+  .logo {
+    font-size: 15px;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  /* Hero */
+  .hero {
+    height: calc(100svh - 56px);
+    min-height: 544px;
+  }
+
+  .hero-text {
+    right: var(--pad);
+    bottom: 26px;
+    max-width: 342px;
+    gap: 40px;
+  }
+
+  .hero-title {
+    font-size: clamp(56px, 20vw, 78px);
+  }
+
+  .services {
+    column-gap: 12px;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    line-height: 2.2;
+  }
+
+  /* Titlurile de secțiune */
+  .section-head {
+    display: block;
+    margin-bottom: 0;
+  }
+
+  .section-title {
+    font-size: 64px;
+    line-height: 0.95;
+  }
+
+  .section-intro {
+    max-width: none;
+    margin: 20px 0 48px;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  /* Projects */
+  .projects {
+    padding: 120px var(--pad) 56px;
+  }
+
+  .project-grid {
+    column-gap: 20px;
+    row-gap: 48px;
+  }
+
+  .project-card {
+    gap: 14px;
+  }
+
+  .project-image {
+    font-size: 10px;
+  }
+
+  .project-info {
+    gap: 6px;
+  }
+
+  .project-number,
+  .project-link {
+    font-size: 12px;
+  }
+
+  .project-name {
+    font-size: 19px;
+    line-height: 1.15;
+  }
+
+  .project-meta,
+  .project-text {
+    font-size: 13px;
+  }
+
+  .project-text,
+  .project-link {
+    margin-top: 6px;
+  }
+
+  /* Manifesto și Hire */
+  .manifesto,
+  .hire {
+    padding: 72px var(--pad) 56px;
+  }
+
+  .manifesto .section-title {
+    margin-bottom: 40px;
+  }
+
+  .manifesto-text {
+    gap: 28px;
+    font-size: 17px;
+  }
+
+  .package-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .package {
+    padding: 24px;
+    gap: 14px;
+  }
+
+  .package-top {
+    font-size: 12px;
+  }
+
+  .package-name {
+    font-size: 26px;
+  }
+
+  .package-price {
+    font-size: 36px;
+  }
+
+  .package-list {
+    margin-top: 4px;
+    font-size: 15px;
+  }
+
+  .package-list li {
+    padding: 9px 0;
+  }
+
+  .section-end {
+    margin-top: 24px;
+  }
+
+  /* Footer */
+  .site-footer {
+    height: 600px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 28px;
+    padding-bottom: 76px;
+  }
+}
