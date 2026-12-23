@@ -4,6 +4,7 @@
   --font-display: 'Hanken Grotesk', sans-serif;
   --font-body: 'Inter Tight', sans-serif;
   --font-logo: 'Montserrat', sans-serif;
+  --line: color-mix(in srgb, var(--ink) 18%, transparent);
 }
 
 *,
@@ -17,7 +18,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
-  font-weight: 300;
+  font-weight: 400;
 }
 
 h1 {
@@ -97,6 +98,7 @@ h1 {
   font-size: 15px;
   letter-spacing: 0.09em;
   line-height: 2.35;
+  font-weight: 300;
 }
 
 .services li:nth-child(3n + 2) {
@@ -105,4 +107,108 @@ h1 {
 
 .services li:nth-child(3n) {
   justify-self: end;
+}
+
+.projects {
+  padding: 300px 72px 160px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 96px;
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 128px;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+.section-intro {
+  margin: 0;
+  max-width: 420px;
+  text-align: right;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.95;
+  letter-spacing: 0.02em;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 120px;
+}
+
+.project-card {
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+}
+
+.project-image {
+  flex: none;
+  width: 300px;
+  aspect-ratio: 2 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+  color: inherit;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 4px;
+  min-width: 0;
+}
+
+.project-number {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  opacity: 0.6;
+}
+
+.project-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-meta {
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  opacity: 0.75;
+}
+
+.project-text {
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+.project-link {
+  margin-top: 14px;
+  color: inherit;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-underline-offset: 4px;
 }
