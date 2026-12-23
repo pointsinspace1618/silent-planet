@@ -63,12 +63,13 @@ h1 {
 
 .hero {
   position: relative;
-  height: 804px;
+  height: calc(100svh - 96px);
+  min-height: 560px;
 }
 
 .hero-text {
   position: absolute;
-  right: 154px;
+  right: clamp(48px, 10.7vw, 154px);
   bottom: 56px;
   display: flex;
   flex-direction: column;
@@ -78,7 +79,7 @@ h1 {
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 160px;
+  font-size: clamp(96px, 11.1vw, 160px);
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.03em;
