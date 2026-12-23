@@ -1,12 +1,25 @@
+:root {
+  --bg: #2B2B2B;
+  --ink: #EFE7D6;
+  --font-display: 'Hanken Grotesk', sans-serif;
+  --font-body: 'Inter Tight', sans-serif;
+}
+
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    font-family: sans-serif;
-    background-color: #0f2a2e;
-    color: #efe8d8;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 300;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
 }
