@@ -212,3 +212,58 @@ h1 {
   text-transform: uppercase;
   text-underline-offset: 4px;
 }
+
+.section-end {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 48px;
+}
+
+.more-link,
+.back-top {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.more-link {
+  gap: 6px;
+  opacity: 0.75;
+}
+
+.more-link span {
+  letter-spacing: 0.2em;
+}
+
+.back-top {
+  gap: 10px;
+}
+
+.manifesto {
+  padding: 120px 72px 200px;
+}
+
+.manifesto .section-title {
+  margin-bottom: 96px;
+}
+
+.manifesto-text {
+  width: 760px;
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+.manifesto-text p {
+  margin: 0;
+}
