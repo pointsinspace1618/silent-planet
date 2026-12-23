@@ -732,4 +732,20 @@ h1 {
   .footer-tagline {
     font-size: 10px;
   }
+
+    .footer-contact {
+    grid-column: 1 / -1;
+  }
+
+  .footer-col {
+    gap: 4px;
+  }
+
+  .footer-label {
+    font-size: 12px;
+  }
+
+  .footer-item {
+    font-size: 15px;
+  }
 }
