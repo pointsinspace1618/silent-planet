@@ -267,3 +267,70 @@ h1 {
 .manifesto-text p {
   margin: 0;
 }
+
+.hire {
+  padding: 120px 72px 200px;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.package {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  border: 1px solid var(--line);
+}
+
+.package-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 13px;
+}
+
+.package-label {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.package-save {
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+}
+
+.package-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.package-price {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.package-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.package-list li {
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
