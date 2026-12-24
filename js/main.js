@@ -192,10 +192,7 @@ if (horizon) {
     const w = horizon.clientWidth;
     const h = horizon.clientHeight;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    if (
-      horizon.width !== Math.round(w * dpr) ||
-      horizon.height !== Math.round(h * dpr)
-    ) {
+    if (horizon.width !== Math.round(w * dpr) || horizon.height !== Math.round(h * dpr)) {
       horizon.width = Math.round(w * dpr);
       horizon.height = Math.round(h * dpr);
     }
@@ -203,13 +200,10 @@ if (horizon) {
     hctx.clearRect(0, 0, w, h);
 
     const styles = getComputedStyle(horizon);
-    const rgb = styles.color.match(/\d+/g).slice(0, 3).join(",");
-      .color.match(/\d+/g)
-      .slice(0, 3)
-      .join(",");
-    const HORIZON = parseFloat(styles.getPropertyValue("--horizon-y"));
-    const COLUMNS = parseFloat(styles.getPropertyValue("--horizon-cols"));
-    const ROWS = parseFloat(styles.getPropertyValue("--horizon-rows"));
+    const rgb = styles.color.match(/\d+/g).slice(0, 3).join(',');
+    const HORIZON = parseFloat(styles.getPropertyValue('--horizon-y'));
+    const COLUMNS = parseFloat(styles.getPropertyValue('--horizon-cols'));
+    const ROWS = parseFloat(styles.getPropertyValue('--horizon-rows'));
 
     const horizonY = h * HORIZON;
     const centerX = w / 2;
@@ -230,8 +224,7 @@ if (horizon) {
     const step = (w / depth / COLUMNS) * 2;
     const path = new Path2D();
 
-    const span =
-      Math.ceil(((Math.max(centerX, w - centerX) / depth) * FAR) / step) + 2;
+    const span = Math.ceil((Math.max(centerX, w - centerX) / depth) * FAR / step) + 2;
     for (let k = -span; k <= span; k++) {
       const x = k * step;
       path.moveTo(screenX(x, NEAR * 0.5), screenY(NEAR * 0.5));
