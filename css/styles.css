@@ -8,11 +8,21 @@
   --pad: 72px;
 }
 
+:root[data-theme="light"] {
+  --bg: #EFE7D6;
+  --ink: #2B2B2B;
+}
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
 
 body {
   margin: 0;
@@ -416,6 +426,42 @@ h1 {
   text-decoration: none;
 }
 
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: var(--pad);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.theme-sep,
+.theme-light {
+  opacity: 0.35;
+}
+
+:root[data-theme="light"] .theme-light {
+  opacity: 1;
+}
+
+:root[data-theme="light"] .theme-dark {
+  opacity: 0.35;
+}
+
+
+
+
+
 @media (max-width: 1180px) {
   /* aici intră doar diferențele pentru tabletă */
 }
@@ -750,4 +796,11 @@ h1 {
   .footer-item {
     font-size: 15px;
   }
+  .theme-toggle {
+    top: 16px;
+    height: 36px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
 }

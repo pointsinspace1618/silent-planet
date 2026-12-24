@@ -11,10 +11,11 @@
       href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@700;800&family=Inter+Tight:wght@300;400;500&family=Montserrat:wght@900&display=swap"
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
   </head>
   <body>
     <body>
-      <div class="page">
+      <div class="page" id="top">
         <header class="site-header">
           <a class="logo" href="/">silent planet studio</a>
           <nav class="site-nav">
@@ -25,7 +26,36 @@
         </header>
 
         <main>
-          <section class="hero" id="top">
+          <section class="hero">
+            <button
+              class="theme-toggle"
+              type="button"
+              aria-pressed="true"
+              aria-label="Switch between light and dark"
+            >
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="6"
+                  cy="6"
+                  r="5.25"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1"
+                />
+                <path
+                  d="M6 0.75 A5.25 5.25 0 0 1 6 11.25 Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span class="theme-light">Light</span>
+              <span class="theme-sep">/</span>
+              <span class="theme-dark">Dark</span>
+            </button>
             <div class="hero-text">
               <h1 class="hero-title">Design w/<br />purpose</h1>
               <ul class="services">
@@ -351,7 +381,6 @@
                   >
                 </span>
               </div>
-             
             </div>
 
             <div class="footer-col footer-contact">
