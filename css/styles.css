@@ -382,7 +382,7 @@ h1 {
 .footer-tagline {
   display: flex;
   justify-content: space-between;
-  padding: 0 1px;
+  padding: 0 3px 0 1px;
   font-size: 11px;
   line-height: 1;
   opacity: 0.75;
