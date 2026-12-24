@@ -172,7 +172,7 @@ body::before {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  margin-bottom: 96px;
+  margin-bottom: var(--head-gap);
 }
 
 .section-title {
@@ -293,7 +293,7 @@ body::before {
   padding: var(--section-top) var(--pad) var(--section-bottom);
 }
 .manifesto .section-title {
-  margin-bottom: 96px;
+  margin-bottom: var(--head-gap);
 }
 
 .manifesto-body {
@@ -493,7 +493,7 @@ body::before {
 
 .horizon {
   position: absolute;
-  inset: 0;
+  top: 0;
   left: 50%;
   width: 100vw;
   height: 100%;
@@ -924,10 +924,6 @@ body::before {
 
   .project-image {
     font-size: 10px;
-  }
-
-  .projects .section-head {
-    margin-bottom: 0;
   }
 
   .project-info {

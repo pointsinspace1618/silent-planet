@@ -1,53 +1,56 @@
 const root = document.documentElement;
-const themeButton = document.querySelector('.theme-toggle');
+const themeButton = document.querySelector(".theme-toggle");
 
-const savedTheme = localStorage.getItem('sp-theme');
+const savedTheme = localStorage.getItem("sp-theme");
 if (savedTheme) {
   root.dataset.theme = savedTheme;
 }
-themeButton.setAttribute('aria-pressed', root.dataset.theme !== 'light');
+themeButton.setAttribute("aria-pressed", root.dataset.theme !== "light");
 
-themeButton.addEventListener('click', () => {
-  const nextTheme = root.dataset.theme === 'light' ? 'dark' : 'light';
+themeButton.addEventListener("click", () => {
+  const nextTheme = root.dataset.theme === "light" ? "dark" : "light";
   root.dataset.theme = nextTheme;
-  localStorage.setItem('sp-theme', nextTheme);
-  themeButton.setAttribute('aria-pressed', nextTheme === 'dark');
+  localStorage.setItem("sp-theme", nextTheme);
+  themeButton.setAttribute("aria-pressed", nextTheme === "dark");
 });
 
-const menuButton = document.querySelector('.menu-button');
-const menuLinks = document.querySelectorAll('.mobile-menu a');
+const menuButton = document.querySelector(".menu-button");
+const menuLinks = document.querySelectorAll(".mobile-menu a");
 
 function setMenu(open) {
-  root.classList.toggle('menu-open', open);
-  menuButton.setAttribute('aria-expanded', open);
-  menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  root.classList.toggle("menu-open", open);
+  menuButton.setAttribute("aria-expanded", open);
+  menuButton.setAttribute(
+    "aria-label",
+    open ? menuButton.dataset.closeLabel : menuButton.dataset.openLabel,
+  );
 }
 
-menuButton.addEventListener('click', () => {
-  setMenu(!root.classList.contains('menu-open'));
+menuButton.addEventListener("click", () => {
+  setMenu(!root.classList.contains("menu-open"));
 });
 
 menuLinks.forEach((link) => {
-  link.addEventListener('click', () => setMenu(false));
+  link.addEventListener("click", () => setMenu(false));
 });
 
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') {
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
     setMenu(false);
   }
 });
 
-const sphere = document.querySelector('.sphere');
+const sphere = document.querySelector(".sphere");
 
 if (sphere) {
-  const ctx = sphere.getContext('2d');
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const ctx = sphere.getContext("2d");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   const STEP = 20;
-  const TILT_X = 18 * Math.PI / 180;
-  const TILT_Z = 24 * Math.PI / 180;
+  const TILT_X = (18 * Math.PI) / 180;
+  const TILT_Z = (24 * Math.PI) / 180;
   const SEGMENTS = 120;
-  const SPEED = 2 * Math.PI / 180;
+  const SPEED = (2 * Math.PI) / 180;
   const LAYERS = 16;
   const BACK_OPACITY = 0.05;
   const FRONT_OPACITY = 0.85;
@@ -91,25 +94,33 @@ if (sphere) {
         const a = points[i];
         const b = points[i + 1];
         const depth = ((a[2] + b[2]) / 2 + 1) / 2;
-        const index = Math.min(LAYERS - 1, Math.max(0, Math.floor(depth * LAYERS)));
+        const index = Math.min(
+          LAYERS - 1,
+          Math.max(0, Math.floor(depth * LAYERS)),
+        );
         layers[index].moveTo(a[0], a[1]);
         layers[index].lineTo(b[0], b[1]);
       }
     }
 
     for (let k = 0; k < 180; k += STEP) {
-      const lambda = k * Math.PI / 180;
+      const lambda = (k * Math.PI) / 180;
       const points = [];
       for (let i = 0; i <= SEGMENTS; i++) {
         const t = (i / SEGMENTS) * 2 * Math.PI;
-        points.push(project(Math.asin(Math.sin(t)), Math.cos(t) >= 0 ? lambda : lambda + Math.PI));
+        points.push(
+          project(
+            Math.asin(Math.sin(t)),
+            Math.cos(t) >= 0 ? lambda : lambda + Math.PI,
+          ),
+        );
       }
       addLine(points);
     }
 
     const top = Math.floor(80 / STEP) * STEP;
     for (let p = -top; p <= top; p += STEP) {
-      const phi = p * Math.PI / 180;
+      const phi = (p * Math.PI) / 180;
       const points = [];
       for (let i = 0; i <= SEGMENTS; i++) {
         points.push(project(phi, (i / SEGMENTS) * 2 * Math.PI));
@@ -119,7 +130,7 @@ if (sphere) {
 
     const styles = getComputedStyle(sphere);
     ctx.strokeStyle = styles.color;
-    ctx.lineWidth = parseFloat(styles.getPropertyValue('--sphere-line')) || 0.5;
+    ctx.lineWidth = parseFloat(styles.getPropertyValue("--sphere-line")) || 0.5;
 
     for (let k = 0; k < LAYERS; k++) {
       const d = (k + 0.5) / LAYERS;
@@ -162,39 +173,44 @@ if (sphere) {
     update();
   }).observe(sphere);
 
-  reduceMotion.addEventListener('change', update);
-  window.addEventListener('resize', draw);
-  themeButton.addEventListener('click', draw);
+  reduceMotion.addEventListener("change", update);
+  window.addEventListener("resize", draw);
+  themeButton.addEventListener("click", draw);
 
   draw();
   update();
 }
 
-const horizon = document.querySelector('.horizon');
+const horizon = document.querySelector(".horizon");
 
 if (horizon) {
-  const hctx = horizon.getContext('2d');
+  const hctx = horizon.getContext("2d");
 
-  
   const STRENGTH = 0.7;
 
   function drawHorizon() {
     const w = horizon.clientWidth;
     const h = horizon.clientHeight;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    if (horizon.width !== Math.round(w * dpr) || horizon.height !== Math.round(h * dpr)) {
+    if (
+      horizon.width !== Math.round(w * dpr) ||
+      horizon.height !== Math.round(h * dpr)
+    ) {
       horizon.width = Math.round(w * dpr);
       horizon.height = Math.round(h * dpr);
     }
     hctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     hctx.clearRect(0, 0, w, h);
 
-    const rgb = getComputedStyle(horizon).color.match(/\d+/g).slice(0, 3).join(',');
-        const styles = getComputedStyle(horizon);
-    const HORIZON = parseFloat(styles.getPropertyValue('--horizon-y'));
-    const COLUMNS = parseFloat(styles.getPropertyValue('--horizon-cols'));
-    const ROWS = parseFloat(styles.getPropertyValue('--horizon-rows'));
-    
+    const styles = getComputedStyle(horizon);
+    const rgb = styles.color.match(/\d+/g).slice(0, 3).join(",");
+      .color.match(/\d+/g)
+      .slice(0, 3)
+      .join(",");
+    const HORIZON = parseFloat(styles.getPropertyValue("--horizon-y"));
+    const COLUMNS = parseFloat(styles.getPropertyValue("--horizon-cols"));
+    const ROWS = parseFloat(styles.getPropertyValue("--horizon-rows"));
+
     const horizonY = h * HORIZON;
     const centerX = w / 2;
 
@@ -214,7 +230,8 @@ if (horizon) {
     const step = (w / depth / COLUMNS) * 2;
     const path = new Path2D();
 
-    const span = Math.ceil((Math.max(centerX, w - centerX) / depth) * FAR / step) + 2;
+    const span =
+      Math.ceil(((Math.max(centerX, w - centerX) / depth) * FAR) / step) + 2;
     for (let k = -span; k <= span; k++) {
       const x = k * step;
       path.moveTo(screenX(x, NEAR * 0.5), screenY(NEAR * 0.5));
@@ -231,7 +248,7 @@ if (horizon) {
     hctx.stroke(path);
   }
 
-  window.addEventListener('resize', drawHorizon);
-  themeButton.addEventListener('click', drawHorizon);
+  window.addEventListener("resize", drawHorizon);
+  themeButton.addEventListener("click", drawHorizon);
   drawHorizon();
 }
