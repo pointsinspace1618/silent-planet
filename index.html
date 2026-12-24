@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ro">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,414 +10,411 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@700;800&family=Inter+Tight:wght@300;400;500&family=Montserrat:wght@900&display=swap"
     />
-    <link rel="stylesheet" href="css/styles.css" />
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script src="/js/main.js" defer></script>
   </head>
   <body>
-    <body>
-      <div class="page" id="top">
-        <header class="site-header">
-          <a class="logo" href="/">silent planet studio</a>
-          <nav class="site-nav">
-            <a href="projects.html">Projects</a>
-            <a href="#manifesto">Manifesto</a>
-            <a href="hire.html">Hire</a>
-          </nav>
-<button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
-  <span class="menu-icon"><span></span><span></span></span>
-</button>
+    <div class="page" id="top">
+      <header class="site-header">
+        <a class="logo" href="/">silent planet studio</a>
+        <nav class="site-nav">
+          <a href="/proiecte.html">Proiecte</a>
+          <a href="#manifesto">Manifesto</a>
+          <a href="/oferta.html">Ofertă</a>
+        </nav>
 
-        </header>
+        <span class="lang-group">
+          <span class="nav-sep" aria-hidden="true"></span>
+          <a class="lang-switch" href="/en/" hreflang="en" aria-label="English">
+            <span class="lang-on">RO</span>
+            <span class="lang-slash" aria-hidden="true">/</span>
+            <span class="lang-off">EN</span>
+          </a>
+        </span>
 
-<nav class="mobile-menu" id="mobile-menu" aria-label="Menu">
-  <a href="projects.html">Projects</a>
-  <a href="#manifesto">Manifesto</a>
-  <a href="hire.html">Hire</a>
-</nav>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Deschide meniul"
+          data-open-label="Deschide meniul"
+          data-close-label="Închide meniul"
+        >
+          <span class="menu-icon"><span></span><span></span></span>
+        </button>
+      </header>
 
-        <main>
-          <section class="hero">
-            <button
-              class="theme-toggle"
-              type="button"
-              aria-pressed="true"
-              aria-label="Switch between light and dark"
-            >
-              <svg
-                width="12"
-                height="12"
-                viewBox="0 0 12 12"
-                aria-hidden="true"
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Meniu">
+        <a href="/proiecte.html">Proiecte</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="/oferta.html">Ofertă</a>
+      </nav>
+
+      <main>
+        <section class="hero">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-pressed="true"
+            aria-label="Comută între zi și noapte"
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+              <circle
+                cx="6"
+                cy="6"
+                r="5.25"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1"
+              />
+              <path d="M6 0.75 A5.25 5.25 0 0 1 6 11.25 Z" fill="currentColor" />
+            </svg>
+            <span class="theme-light">Zi</span>
+            <span class="theme-sep">/</span>
+            <span class="theme-dark">Noapte</span>
+          </button>
+          <div class="hero-text">
+            <h1 class="hero-title">Design w/<br />purpose</h1>
+            <ul class="services">
+              <li>branding complet</li>
+              <li>logo</li>
+              <li>ilustrație tradițională</li>
+              <li>design de copertă</li>
+              <li>editorial</li>
+              <li>print</li>
+              <li>fotografie de produs</li>
+              <li>web design</li>
+              <li>social media</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="projects" id="projects">
+          <div class="section-head">
+            <h2 class="section-title">Proiecte</h2>
+            <p class="section-intro">
+              Abordăm fiecare proiect ca pe o creație artistică, cu schițe,
+              încercări și atenție la detalii. Deschide unul ca să vezi procesul
+              creativ.
+            </p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <a
+                class="project-image label"
+                href="/vizuroiu.html"
+                aria-label="Vizuroiu Media"
+                >Imagine proiect</a
               >
-                <circle
-                  cx="6"
-                  cy="6"
-                  r="5.25"
+              <div class="project-info">
+                <span class="project-number label">01</span>
+                <a class="project-name" href="/vizuroiu.html">Vizuroiu Media</a>
+                <span class="project-meta">Branding complet · 2025</span>
+                <p class="project-text">
+                  [Scurtă descriere a proiectului: cerința clientului, ideea de
+                  la care a pornit logo-ul și ce a rezultat.]
+                </p>
+                <a class="project-link label" href="/vizuroiu.html">Vezi procesul</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a
+                class="project-image label"
+                href="/dentvip.html"
+                aria-label="DentVip Clinic"
+                >Imagine proiect</a
+              >
+              <div class="project-info">
+                <span class="project-number label">02</span>
+                <a class="project-name" href="/dentvip.html">DentVip Clinic</a>
+                <span class="project-meta">Branding complet · 2026</span>
+                <p class="project-text">
+                  [Scurtă descriere a proiectului: cerința clientului, ideea de
+                  la care a pornit logo-ul și ce a rezultat.]
+                </p>
+                <a class="project-link label" href="/dentvip.html">Vezi procesul</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a
+                class="project-image label"
+                href="/bonivo.html"
+                aria-label="Bonivo.ai"
+                >Imagine proiect</a
+              >
+              <div class="project-info">
+                <span class="project-number label">03</span>
+                <a class="project-name" href="/bonivo.html">Bonivo.ai</a>
+                <span class="project-meta">Design de logo · 2026</span>
+                <p class="project-text">
+                  [Scurtă descriere a proiectului: cerința clientului, ideea de
+                  la care a pornit logo-ul și ce a rezultat.]
+                </p>
+                <a class="project-link label" href="/bonivo.html">Vezi procesul</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a
+                class="project-image label"
+                href="/papas.html"
+                aria-label="Papa's Burger"
+                >Imagine proiect</a
+              >
+              <div class="project-info">
+                <span class="project-number label">04</span>
+                <a class="project-name" href="/papas.html">Papa's Burger</a>
+                <span class="project-meta"
+                  >Fotografie culinară, design de afiș · 2026</span
+                >
+                <p class="project-text">
+                  [Scurtă descriere a proiectului: cerința clientului, ideea de
+                  la care a pornit logo-ul și ce a rezultat.]
+                </p>
+                <a class="project-link label" href="/papas.html">Vezi procesul</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-end">
+            <a class="more-link label" href="/proiecte.html"
+              >Vezi mai multe proiecte<span aria-hidden="true">...</span></a
+            >
+          </div>
+          <div class="section-end">
+            <a class="back-top label" href="#top">
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                <path
+                  d="M6 11V1M1.5 5.5L6 1l4.5 4.5"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="1"
                 />
+              </svg>
+              Înapoi sus
+            </a>
+          </div>
+        </section>
+
+        <section class="manifesto" id="manifesto">
+          <h2 class="section-title">Manifesto</h2>
+          <div class="manifesto-text">
+            <p>
+              La început nu exista formă și totul era învăluit în întuneric.
+              Atunci Creatorul a vorbit peste haos și toate au luat ființă.
+              Fiecare lucru și-a primit structura și forma, textura, culoarea și
+              căldura. Toate aveau un loc și un sens, vorbite în ele de Creatorul
+              lor. El este bun și toate erau bune. Împreună erau foarte bune.
+            </p>
+            <p>
+              Am fost făcuți după chipul și asemănarea Lui și am primit chemarea
+              de a îngriji lucrarea Sa și de a aduce ordine în ea. Ecoul acelei
+              prime chemări se aude încă în munca noastră de fiecare zi. Cine
+              clădește o afacere, scrie o carte sau dă viață unei organizații
+              continuă, poate fără să știe, lucrarea începută la creație.
+            </p>
+            <p>
+              Orice proiect începe într-un fel de haos, cu idei împrăștiate care
+              încă nu și-au găsit forma. Aici arta și designul pot face lumină.
+              Ce era încâlcit începe să se vadă limpede, iar ce era nespus își
+              găsește glasul.
+            </p>
+            <p>
+              În procesul de creație căutăm ordinea. Cu hârtie și creion, peniță
+              și pensulă, pixeli și cod, căutăm locul, forma, culoarea și sensul fiecărui element
+              ca parte din întreg. Uneori răspunsul e simplu. De cele mai multe
+              ori, armonia trebuie descifrată.
+            </p>
+            <p>
+              Munca ta are valoare. Te putem ajuta să o arăți clar, ca cei care
+              au nevoie de ea să o poată găsi și înțelege. Și ea face parte din
+              lucrarea cea bună.
+            </p>
+          </div>
+          <div class="section-end">
+            <a class="back-top label" href="#top">
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
                 <path
-                  d="M6 0.75 A5.25 5.25 0 0 1 6 11.25 Z"
-                  fill="currentColor"
+                  d="M6 11V1M1.5 5.5L6 1l4.5 4.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1"
                 />
               </svg>
-              <span class="theme-light">Light</span>
-              <span class="theme-sep">/</span>
-              <span class="theme-dark">Dark</span>
-            </button>
-            <div class="hero-text">
-              <h1 class="hero-title">Design w/<br />purpose</h1>
-              <ul class="services">
-                <li>full branding</li>
-                <li>logo</li>
-                <li>traditional illustration</li>
-                <li>book cover design</li>
-                <li>editorial</li>
-                <li>print</li>
-                <li>product photography</li>
-                <li>web design</li>
-                <li>social media</li>
-              </ul>
-            </div>
-          </section>
-          <section class="projects" id="projects">
-            <div class="section-head">
-              <h2 class="section-title">Projects</h2>
-              <p class="section-intro">
-                We approach every project as an art piece, with sketches, trials
-                and attention to detail. Open one to see the creative process.
-              </p>
-            </div>
-
-            <div class="project-grid">
-              <article class="project-card">
-                <a class="project-image label"
-                  href="vizuroiu.html"
-                  aria-label="Vizuroiu Media"
-                  >Project image</a
-                >
-                <div class="project-info">
-                  <span class="project-number label">01</span>
-                  <a class="project-name" href="vizuroiu.html"
-                    >Vizuroiu Media</a
-                  >
-                  <span class="project-meta">Full branding · 2025</span>
-                  <p class="project-text">
-                    [Short project description: the client's brief, the idea
-                    behind the logo and the outcome.]
-                  </p>
-                  <a class="project-link label" href="vizuroiu.html">View process</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <a
-                  class="project-image label"
-                  href="dentvip.html"
-                  aria-label="DentVip Clinic"
-                  >Project image</a
-                >
-                <div class="project-info">
-                  <span class="project-number label">01</span>
-                  <a class="project-name" href="dentvip.html">DentVip Clinic</a>
-                  <span class="project-meta">Full branding · 2026</span>
-                  <p class="project-text">
-                    [Short project description: the client's brief, the idea
-                    behind the logo and the outcome.]
-                  </p>
-                  <a class="project-link label" href="dentvip.html">View process</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <a
-                  class="project-image label"
-                  href="bonivo.html"
-                  aria-label="Bonivo.ai"
-                  >Project image</a
-                >
-                <div class="project-info">
-                  <span class="project-number label">01</span>
-                  <a class="project-name" href="bonivo.html">Bonivo.ai</a>
-                  <span class="project-meta">Full branding · 2026</span>
-                  <p class="project-text">
-                    [Short project description: the client's brief, the idea
-                    behind the logo and the outcome.]
-                  </p>
-                  <a class="project-link label" href="bonivo.html">View process</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <a
-                  class="project-image label"
-                  href="papas.html"
-                  aria-label="Papa's Burger"
-                  >Project image</a
-                >
-                <div class="project-info">
-                  <span class="project-number label">01</span>
-                  <a class="project-name" href="papas.html">Papa's Burger</a>
-                  <span class="project-meta">Full branding · 2026</span>
-                  <p class="project-text">
-                    [Short project description: the client's brief, the idea
-                    behind the logo and the outcome.]
-                  </p>
-                  <a class="project-link label" href="papas.html">View process</a>
-                </div>
-              </article>
-            </div>
-            <div class="section-end">
-              <a class="more-link" href="projects.html"
-                >Show more projects<span aria-hidden="true">...</span></a
-              >
-            </div>
-            <div class="section-end">
-              <a class="back-top" href="#top">
-                <svg
-                  width="12"
-                  height="12"
-                  viewBox="0 0 12 12"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 11V1M1.5 5.5L6 1l4.5 4.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1"
-                  />
-                </svg>
-                Back to top
-              </a>
-            </div>
-          </section>
-          <section class="manifesto" id="manifesto">
-            <h2 class="section-title">Manifesto</h2>
-            <div class="manifesto-text">
-              <p>
-                In the beginning there was no form, and everything was wrapped
-                in darkness. Then the Creator spoke over the chaos, and all
-                things came to be. Each thing received its structure and form,
-                its texture, colour and warmth. All had a place and a purpose,
-                spoken into them by their Creator. He is good, and all things
-                were good. Together they were very good.
-              </p>
-              <p>
-                We were made in His image and likeness, and given the calling to
-                tend His work and bring order to it. The echo of that first
-                calling still sounds in our everyday work. Whoever builds a
-                business, writes a book or brings an organisation to life
-                carries on, perhaps without knowing it, the work begun at
-                creation.
-              </p>
-              <p>
-                Every project begins in a kind of chaos, with scattered ideas
-                that have not yet found their form. Here art and design can
-                bring light. What was tangled begins to come clear, and what was
-                unspoken finds its voice.
-              </p>
-              <p>
-                In the creative process we look for order. With paper and
-                pencil, pen and brush, pixels and code, we seek for the place,
-                shape, color and purpose of each element as part of the whole.
-                Sometimes the answer is simple. More often, the harmony has to
-                be uncovered.
-              </p>
-              <p>
-                Your work has value. We can help you show it clearly, so that
-                those who need it can find and understand it. It, too, is part
-                of the good work.
-              </p>
-            </div>
-            <div class="section-end">
-              <a class="back-top" href="#top">
-                <svg
-                  width="12"
-                  height="12"
-                  viewBox="0 0 12 12"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 11V1M1.5 5.5L6 1l4.5 4.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1"
-                  />
-                </svg>
-                Back to top
-              </a>
-            </div>
-          </section>
-          <section class="hire" id="hire">
-            <div class="section-head">
-              <h2 class="section-title">Hire</h2>
-              <p class="section-intro">
-                Each package bundles services that work well together, so you
-                save 20–60% compared to booking them separately. Need something
-                specific? Choose from the individual services below.
-              </p>
-            </div>
-
-            <div class="package-grid">
-              <article class="package">
-                <div class="package-top">
-                  <span class="package-label">Package 01</span>
-                  <span class="package-save">Save 35%</span>
-                </div>
-                <h3 class="package-name">Start</h3>
-                <span class="package-price">€900</span>
-                <ul class="package-list">
-                  <li>Logo and brand board</li>
-                  <li>Animated logo</li>
-                  <li>Business card</li>
-                  <li>Social media template kit</li>
-                  <li>Flyer or poster</li>
-                  <li>Banner or roll-up</li>
-                </ul>
-              </article>
-
-              <article class="package">
-                <div class="package-top">
-                  <span class="package-label">Package 02</span>
-                  <span class="package-save">Save 40%</span>
-                </div>
-                <h3 class="package-name">Launch</h3>
-                <span class="package-price">€1,890</span>
-                <ul class="package-list">
-                  <li>Complete visual identity</li>
-                  <li>Website or landing page</li>
-                  <li>Website animation</li>
-                  <li>Social media template kit</li>
-                  <li>Animated logo</li>
-                  <li>Stationery set</li>
-                  <li>10 social media posts</li>
-                  <li>5 social media carousels</li>
-                  <li>Display screen loop, 30 s</li>
-                  <li>Extra revision round</li>
-                  <li>Social animation, 15 s</li>
-                </ul>
-              </article>
-
-              <article class="package">
-                <div class="package-top">
-                  <span class="package-label">Package 03</span>
-                  <span class="package-save">Save 45%</span>
-                </div>
-                <h3 class="package-name">Author</h3>
-                <span class="package-price">€560</span>
-                <ul class="package-list">
-                  <li>Book cover design</li>
-                  <li>Book layout, up to 200 pages</li>
-                  <li>Print preparation</li>
-                  <li>Animated cover for social media</li>
-                  <li>Book launch poster</li>
-                  <li>Author business card</li>
-                  <li>Extra revision round</li>
-                  <li>Author stationery set</li>
-                </ul>
-              </article>
-
-              <article class="package">
-                <div class="package-top">
-                  <span class="package-label">Package 04</span>
-                  <span class="package-save">Save 40%</span>
-                </div>
-                <h3 class="package-name">Restaurant</h3>
-                <span class="package-price">€1,690</span>
-                <ul class="package-list">
-                  <li>Logo and brand board</li>
-                  <li>Restaurant menu</li>
-                  <li>QR digital menu</li>
-                  <li>Website</li>
-                  <li>Food photography, 15 dishes</li>
-                  <li>Display screen loop</li>
-                  <li>Social media template kit</li>
-                  <li>Stationery set</li>
-                  <li>Banner or roll-up</li>
-                  <li>10 social media posts</li>
-                  <li>5 social media carousels</li>
-                  <li>QR table stands</li>
-                  <li>Social animation, 15 s</li>
-                </ul>
-              </article>
-            </div>
-
-            <div class="section-end">
-              <a class="more-link" href="hire.html"
-                >See all packages and services<span aria-hidden="true"
-                  >...</span
-                ></a
-              >
-            </div>
-            <div class="section-end">
-              <a class="back-top" href="#top">
-                <svg
-                  width="12"
-                  height="12"
-                  viewBox="0 0 12 12"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 11V1M1.5 5.5L6 1l4.5 4.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1"
-                  />
-                </svg>
-                Back to top
-              </a>
-            </div>
-          </section>
-        </main>
-        <footer class="site-footer" id="contact">
-          <div class="footer-grid">
-            <div class="footer-brand">
-              <div class="footer-logo">
-                <a class="footer-logo-name" href="#top">silent planet studio</a>
-                <span
-                  class="footer-tagline"
-                  role="text"
-                  aria-label="Design with purpose"
-                >
-                  <span aria-hidden="true"
-                    ><span>D</span><span>E</span><span>S</span><span>I</span
-                    ><span>G</span><span>N</span><span>&nbsp;</span
-                    ><span>W</span><span>I</span><span>T</span><span>H</span
-                    ><span>&nbsp;</span><span>P</span><span>U</span
-                    ><span>R</span><span>P</span><span>O</span><span>S</span
-                    ><span>E</span></span
-                  >
-                </span>
-              </div>
-            </div>
-
-            <div class="footer-col footer-contact">
-              <span class="footer-label">Contact</span>
-              <a class="footer-item" href="mailto:contact@silentplanet.ro"
-                >contact@silentplanet.ro</a
-              >
-              <a class="footer-item" href="tel:+40737354598">+40 737 354 598</a>
-              <span class="footer-item">Timisoara, Romania</span>
-            </div>
-
-            <div class="footer-col">
-              <span class="footer-label">Social</span>
-              <a class="footer-item" href="#">Instagram</a>
-              <a class="footer-item" href="#">Behance</a>
-              <a class="footer-item" href="#">LinkedIn</a>
-            </div>
-
-            <div class="footer-col">
-              <span class="footer-label">Menu</span>
-              <a class="footer-item" href="projects.html">Projects</a>
-              <a class="footer-item" href="#manifesto">Manifesto</a>
-              <a class="footer-item" href="hire.html">Hire</a>
-            </div>
-            <span class="copyright">© 2027 Silent Planet Studio</span>
+              Înapoi sus
+            </a>
           </div>
-        </footer>
-      </div>
-    </body>
+        </section>
+
+        <section class="hire" id="hire">
+          <div class="section-head">
+            <h2 class="section-title">Ofertă</h2>
+            <p class="section-intro">
+              Pachetele adună serviciile care merg bine împreună. Așa
+              economisești între 20% și 60% față de prețul lor separat. Dacă ai
+              nevoie de ceva anume, alege din serviciile de mai jos.
+            </p>
+          </div>
+
+          <div class="package-grid">
+            <article class="package">
+              <div class="package-top">
+                <span class="package-label label">Pachet 01</span>
+                <span class="package-save">Economisești 35%</span>
+              </div>
+              <h3 class="package-name">Start</h3>
+              <span class="package-price">€900</span>
+              <ul class="package-list">
+                <li>Logo și ghid vizual</li>
+                <li>Logo animat</li>
+                <li>Carte de vizită</li>
+                <li>Kit de template-uri pentru social media</li>
+                <li>Flyer sau afiș</li>
+                <li>Banner sau roll-up</li>
+              </ul>
+            </article>
+
+            <article class="package">
+              <div class="package-top">
+                <span class="package-label label">Pachet 02</span>
+                <span class="package-save">Economisești 40%</span>
+              </div>
+              <h3 class="package-name">Lansare</h3>
+              <span class="package-price">€1,890</span>
+              <ul class="package-list">
+                <li>Identitate vizuală completă</li>
+                <li>Site sau landing page</li>
+                <li>Animație pentru site</li>
+                <li>Kit de template-uri pentru social media</li>
+                <li>Logo animat</li>
+                <li>Set de papetărie</li>
+                <li>10 postări pentru social media</li>
+                <li>5 carusele pentru social media</li>
+                <li>Animație pentru ecrane, 30 s</li>
+                <li>Rundă suplimentară de revizii</li>
+                <li>Animație social media, 15 s</li>
+              </ul>
+            </article>
+
+            <article class="package">
+              <div class="package-top">
+                <span class="package-label label">Pachet 03</span>
+                <span class="package-save">Economisești 45%</span>
+              </div>
+              <h3 class="package-name">Autor</h3>
+              <span class="package-price">€560</span>
+              <ul class="package-list">
+                <li>Design de copertă</li>
+                <li>Paginare carte, până la 200 de pagini</li>
+                <li>Pregătire pentru tipar</li>
+                <li>Copertă animată pentru social media</li>
+                <li>Afiș de lansare</li>
+                <li>Carte de vizită de autor</li>
+                <li>Rundă suplimentară de revizii</li>
+                <li>Set de papetărie de autor</li>
+              </ul>
+            </article>
+
+            <article class="package">
+              <div class="package-top">
+                <span class="package-label label">Pachet 04</span>
+                <span class="package-save">Economisești 40%</span>
+              </div>
+              <h3 class="package-name">Restaurant</h3>
+              <span class="package-price">€1,690</span>
+              <ul class="package-list">
+                <li>Logo și ghid vizual</li>
+                <li>Meniu de restaurant</li>
+                <li>Meniu digital cu QR</li>
+                <li>Site</li>
+                <li>Fotografie culinară, 15 preparate</li>
+                <li>Animație pentru ecrane</li>
+                <li>Kit de template-uri pentru social media</li>
+                <li>Set de papetărie</li>
+                <li>Banner sau roll-up</li>
+                <li>10 postări pentru social media</li>
+                <li>5 carusele pentru social media</li>
+                <li>Suporturi QR pentru mese</li>
+                <li>Animație social media, 15 s</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="section-end">
+            <a class="more-link label" href="/oferta.html"
+              >Vezi toate pachetele și serviciile<span aria-hidden="true"
+                >...</span
+              ></a
+            >
+          </div>
+          <div class="section-end">
+            <a class="back-top label" href="#top">
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                <path
+                  d="M6 11V1M1.5 5.5L6 1l4.5 4.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1"
+                />
+              </svg>
+              Înapoi sus
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="contact">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <a class="footer-logo-name" href="#top">silent planet studio</a>
+              <span
+                class="footer-tagline"
+                role="text"
+                aria-label="Design with purpose"
+              >
+                <span aria-hidden="true"
+                  ><span>D</span><span>E</span><span>S</span><span>I</span
+                  ><span>G</span><span>N</span><span>&nbsp;</span
+                  ><span>W</span><span>I</span><span>T</span><span>H</span
+                  ><span>&nbsp;</span><span>P</span><span>U</span
+                  ><span>R</span><span>P</span><span>O</span><span>S</span
+                  ><span>E</span></span
+                >
+              </span>
+            </div>
+          </div>
+
+          <div class="footer-col footer-contact">
+            <span class="footer-label label">Contact</span>
+            <a class="footer-item" href="mailto:contact@silentplanet.ro"
+              >contact@silentplanet.ro</a
+            >
+            <a class="footer-item" href="tel:+40737354598">+40 737 354 598</a>
+            <span class="footer-item">Timișoara, România</span>
+          </div>
+
+          <div class="footer-col">
+            <span class="footer-label label">Social</span>
+            <a class="footer-item" href="#">Instagram</a>
+            <a class="footer-item" href="#">Behance</a>
+            <a class="footer-item" href="#">LinkedIn</a>
+          </div>
+
+          <div class="footer-col">
+            <span class="footer-label label">Meniu</span>
+            <a class="footer-item" href="/proiecte.html">Proiecte</a>
+            <a class="footer-item" href="#manifesto">Manifesto</a>
+            <a class="footer-item" href="/oferta.html">Ofertă</a>
+          </div>
+
+          <span class="copyright">© 2027 Silent Planet Studio</span>
+        </div>
+      </footer>
+    </div>
   </body>
 </html>
