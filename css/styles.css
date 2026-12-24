@@ -15,6 +15,9 @@
     --horizon-y: 0.3;
   --horizon-cols: 24;
   --horizon-rows: 16;
+    --section-top: 64px;
+  --section-bottom: 96px;
+  --head-gap: 56px;
 }
 
 :root[data-theme="light"] {
@@ -162,7 +165,7 @@ body::before {
 }
 
 .projects {
-  padding: 300px var(--pad) 160px;
+  padding: 300px var(--pad) var(--section-bottom);
 }
 
 .section-head {
@@ -194,7 +197,8 @@ body::before {
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 120px;
+  column-gap: 120px;
+  row-gap: 96px;
 }
 
 .project-card {
@@ -260,7 +264,7 @@ body::before {
 .section-end {
   display: flex;
   justify-content: flex-end;
-  margin-top: 48px;
+  margin-top: 24px;
 }
 
 .more-link,
@@ -286,9 +290,8 @@ body::before {
 }
 
 .manifesto {
-  padding: 120px var(--pad) 200px;
+  padding: var(--section-top) var(--pad) var(--section-bottom);
 }
-
 .manifesto .section-title {
   margin-bottom: 96px;
 }
@@ -342,7 +345,7 @@ body::before {
 }
 
 .hire {
-  padding: 120px var(--pad) 200px;
+  padding: var(--section-top) var(--pad) var(--section-bottom);
 }
 
 .package-grid {
@@ -407,7 +410,7 @@ body::before {
 }
 
 .site-footer {
-  height: 460px;
+  height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -569,6 +572,9 @@ body::before {
     --pad: 48px;
     --sphere-x: 16px;
     --sphere-up: 352px;
+    --section-top: 56px;
+  --section-bottom: 88px;
+  --head-gap: 48px;
   }
   .hero-text {
     margin-right: 0;
@@ -584,14 +590,11 @@ body::before {
 
   .projects {
     padding-top: 220px;
-    padding-bottom: 140px;
   }
   .project-image {
     width: 240px;
   }
-  .section-head {
-    margin-bottom: 80px;
-  }
+ 
 
   .section-title {
     font-size: 112px;
@@ -604,12 +607,6 @@ body::before {
   .project-grid {
     column-gap: 64px;
     row-gap: 96px;
-  }
-
-  .manifesto,
-  .hire {
-    padding-top: 100px;
-    padding-bottom: 160px;
   }
 
 .manifesto-body {
@@ -643,6 +640,10 @@ body::before {
     row-gap: 48px;
   }
 
+    .manifesto .section-title {
+    margin-bottom: 24px;
+  }
+
    .manifesto-figure {
     width: 100%;
     max-width: 420px;
@@ -663,6 +664,9 @@ body::before {
         --horizon-y: 0.12;
     --horizon-cols: 16;
     --horizon-rows: 15;
+    --section-top: 48px;
+  --section-bottom: 80px;
+  --head-gap: 40px;
   }
 
   .hero {
@@ -686,9 +690,6 @@ body::before {
     padding-top: 200px;
   }
 
-  .section-head {
-    margin-bottom: 72px;
-  }
 
   .section-title {
     font-size: 96px;
@@ -842,6 +843,9 @@ body::before {
         --horizon-y: 0.06;
     --horizon-cols: 10;
     --horizon-rows: 14;
+    --section-top: 40px;
+  --section-bottom: 40px;
+  --head-gap: 32px;
   }
 
   .label {
@@ -946,15 +950,6 @@ body::before {
   }
 
   /* Manifesto și Hire */
-  .manifesto,
-  .hire {
-    padding: 72px var(--pad) 56px;
-  }
-
-  .manifesto .section-title {
-    margin-bottom: 40px;
-  }
-
   .manifesto-text {
     gap: 28px;
     font-size: 17px;
@@ -996,10 +991,6 @@ body::before {
 
   .package-list li {
     padding: 9px 0;
-  }
-
-  .section-end {
-    margin-top: 24px;
   }
 
   /* Footer */
