@@ -169,3 +169,69 @@ if (sphere) {
   draw();
   update();
 }
+
+const horizon = document.querySelector('.horizon');
+
+if (horizon) {
+  const hctx = horizon.getContext('2d');
+
+  
+  const STRENGTH = 0.7;
+
+  function drawHorizon() {
+    const w = horizon.clientWidth;
+    const h = horizon.clientHeight;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    if (horizon.width !== Math.round(w * dpr) || horizon.height !== Math.round(h * dpr)) {
+      horizon.width = Math.round(w * dpr);
+      horizon.height = Math.round(h * dpr);
+    }
+    hctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    hctx.clearRect(0, 0, w, h);
+
+    const rgb = getComputedStyle(horizon).color.match(/\d+/g).slice(0, 3).join(',');
+        const styles = getComputedStyle(horizon);
+    const HORIZON = parseFloat(styles.getPropertyValue('--horizon-y'));
+    const COLUMNS = parseFloat(styles.getPropertyValue('--horizon-cols'));
+    const ROWS = parseFloat(styles.getPropertyValue('--horizon-rows'));
+    
+    const horizonY = h * HORIZON;
+    const centerX = w / 2;
+
+    const gradient = hctx.createLinearGradient(0, horizonY, 0, h);
+    gradient.addColorStop(0, `rgba(${rgb}, 0)`);
+    gradient.addColorStop(0.25, `rgba(${rgb}, ${STRENGTH * 0.16})`);
+    gradient.addColorStop(0.6, `rgba(${rgb}, ${STRENGTH * 0.4})`);
+    gradient.addColorStop(1, `rgba(${rgb}, ${STRENGTH * 0.32})`);
+    hctx.strokeStyle = gradient;
+    hctx.lineWidth = 0.6;
+
+    const depth = h - horizonY;
+    const NEAR = 1;
+    const FAR = 16;
+    const screenX = (x, z) => centerX + (x / z) * depth;
+    const screenY = (z) => horizonY + depth / z;
+    const step = (w / depth / COLUMNS) * 2;
+    const path = new Path2D();
+
+    const span = Math.ceil((Math.max(centerX, w - centerX) / depth) * FAR / step) + 2;
+    for (let k = -span; k <= span; k++) {
+      const x = k * step;
+      path.moveTo(screenX(x, NEAR * 0.5), screenY(NEAR * 0.5));
+      path.lineTo(screenX(x, FAR), screenY(FAR));
+    }
+
+    for (let j = 0; j <= ROWS; j++) {
+      const z = NEAR * Math.pow(FAR / NEAR, j / ROWS);
+      const y = screenY(z);
+      path.moveTo(0, y);
+      path.lineTo(w, y);
+    }
+
+    hctx.stroke(path);
+  }
+
+  window.addEventListener('resize', drawHorizon);
+  themeButton.addEventListener('click', drawHorizon);
+  drawHorizon();
+}

@@ -12,6 +12,9 @@
   --sphere-y: 624px;
   --sphere-r: 710px;
   --sphere-line: 0.78;
+    --horizon-y: 0.3;
+  --horizon-cols: 24;
+  --horizon-rows: 16;
 }
 
 :root[data-theme="light"] {
@@ -378,6 +381,7 @@ body::before {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
+    position: relative;
 }
 
 .footer-grid {
@@ -386,6 +390,7 @@ body::before {
   column-gap: 48px;
   align-items: start;
   padding: 0 var(--pad) 72px;
+    position: relative;
 }
 
 .footer-brand {
@@ -451,6 +456,14 @@ body::before {
   line-height: 1.8;
   color: inherit;
   text-decoration: none;
+}
+
+.horizon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 .theme-toggle {
@@ -548,6 +561,7 @@ body::before {
   .projects .section-head {
     margin-bottom: 80px;
   }
+
   .section-title {
     font-size: 112px;
   }
@@ -677,6 +691,9 @@ body::before {
     --sphere-y: 306px;
     --sphere-r: 324px;
     --sphere-line: 0.5;
+        --horizon-y: 0.06;
+    --horizon-cols: 10;
+    --horizon-rows: 14;
   }
 
   .label {
@@ -915,6 +932,7 @@ body::before {
   .site-footer {
     height: 600px;
   }
+
 
   .footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
