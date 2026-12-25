@@ -762,10 +762,26 @@ body::before {
     cursor: pointer;
   }
 
-  .menu-icon {
+   .menu-icon {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 4px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  .scrolled:not(.menu-open) .menu-icon {
+    background: color-mix(in srgb, var(--bg) 55%, transparent);
+    border-color: color-mix(in srgb, var(--ink) 12%, transparent);
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
   }
 
   .menu-icon span {
@@ -1079,7 +1095,7 @@ body::before {
   padding: 0px var(--pad) var(--section-bottom);
 }
 
-nav a[aria-current="page"] {
+.site-nav a[aria-current="page"] {
   text-decoration: underline;
   text-underline-offset: 6px;
 }

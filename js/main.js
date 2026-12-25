@@ -40,6 +40,14 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+function updateScrolled() {
+  root.classList.toggle("scrolled", window.scrollY > 40);
+}
+
+window.addEventListener("scroll", updateScrolled, { passive: true });
+updateScrolled();
+
+
 const sphere = document.querySelector(".sphere");
 
 if (sphere) {
